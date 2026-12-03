@@ -111,10 +111,12 @@ ________________________________________<br>
 •	Save: copy running-config startup-config / wr <br>
 ________________________________________<br>
 # Output (Attach Screenshots)
-•	show ip interface brief on R1 and R2 (after configuration)<br>
-•	show ip route on R1 and R2<br>
-•	Successful ping PC1 → PC4; R2 → PC2<br>
-•	Interface up messages after no shutdown on each link <br>
+<img width="1877" height="973" alt="639292536-ba646ce1-18b6-453d-91b1-8c5dc4dd39ce" src="https://github.com/user-attachments/assets/da9a858a-f655-4371-9fc4-c43d2ee372bf" />
+<img width="1862" height="808" alt="639292388-c4e0e3e2-5936-42da-b357-2d625656d96e" src="https://github.com/user-attachments/assets/be6323b7-5829-417d-8f57-5d2cc1c953e7" />
+<img width="1815" height="773" alt="639292456-228bd75e-e571-4811-bf41-3c4d58b87cba" src="https://github.com/user-attachments/assets/bc1c2bce-b9f0-4c61-a8a0-a5011636b6bf" />
+<img width="1747" height="734" alt="639292640-bbdf0575-2088-488a-96f8-2855ede547b9" src="https://github.com/user-attachments/assets/30f32732-1c1e-498d-b95b-2f2719a38139" />
+<img width="1918" height="926" alt="639292702-cfac9882-13ad-42bf-9aa3-7d3eee69298a" src="https://github.com/user-attachments/assets/4072cb9d-cac0-4d5a-82a0-57049f8fc46d" />
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
